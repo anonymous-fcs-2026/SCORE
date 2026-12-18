@@ -1,0 +1,4 @@
+numpy>=1.23
+torch>=2.0
+torchdiffeq>=0.2.3
+pytest>=7.0
